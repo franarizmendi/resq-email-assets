@@ -1,0 +1,7 @@
+Colour,HEX,RGB,Pantone (nearest match; verify against a swatch book),Use
+Deep teal,#0E262A,"14, 38, 42",5463 C,Dark backgrounds and headlines on white
+Red-orange,#FF4801,"255, 72, 1",1655 C,"Logo, buttons, big numbers and large headlines"
+Salmon,#F29B7F,"242, 155, 127",486 C,"Tint on deep teal: rings, outlines, small labels"
+Light teal,#2E7C8A,"46, 124, 138",5483 C,"Links, labels, dividers, checks, thin borders"
+White,#FFFFFF,"255, 255, 255",No ink,Backgrounds and cards; text and logos on deep teal
+Charcoal,#1F1F1F,"31, 31, 31",Neutral Black C,Body text on white; labels on red-orange buttons
